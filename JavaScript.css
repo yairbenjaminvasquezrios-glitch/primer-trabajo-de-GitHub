@@ -1,10 +1,9 @@
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background :url(https://i.programmerhumor.io/2025/05/b095047ca4caec3a7d6c99dff1e520f9b38e410d2c9b4464839c987d1b304934.png) no-repeat center/cover;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
     padding: 0;
-    height: 150vh;
+    height: 165vh;
     background-position: center;
     color: rgb(255, 255, 255);
 }  

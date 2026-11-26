@@ -1,11 +1,11 @@
 body {
 
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background :url(https://www.codemotion.com/magazine/wp-content/uploads/2024/02/css-meme-esp.png) no-repeat center/cover;
+    background :url(https://media0.giphy.com/media/v1.Y2lkPTZjMDliOTUyMTRjNnV6aWpocDVwNno5cWdxbmc3ZzMzMzN3anplOHJrd3BhMnhrZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/yYSSBtDgbbRzq/source.gif) no-repeat center/cover;
     margin: 0;
     padding: 0;
-    color: rgb(255, 230, 0);
-    height: 200vh;
+    color: rgb(240, 154, 128);
+    height: 250vh;
     background-position: center;
 }  
 main {
@@ -13,14 +13,14 @@ main {
     margin: 2rem auto;
     padding: 2rem;
     border-radius: 8px;
-    border: 2px solid #ff0000;
+    border: 2px solid #ffffff;
 }
 p {
     font-size: 36px;
   }
   
 div {
-    color: rgb(255, 230, 0);
+    color: rgb(0, 143, 36);
 }
 button {
     background-color: #ffffff; 
