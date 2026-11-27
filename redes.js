@@ -21,8 +21,6 @@ function responder(num, esCorrecta, msj) {
 
     document.querySelectorAll(`#p${num} button`).forEach(btn => btn.disabled = true);
 }
-
-}
 function activarScreamer() {
     const screamer = document.getElementById('screamer');
     

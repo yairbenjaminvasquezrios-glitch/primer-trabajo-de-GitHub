@@ -75,3 +75,9 @@ footer {
     font-weight: bold;
 
 }
+button{
+    background-color: #ff002b;
+    padding: 15px 30px;
+    font-size: 20px;
+    border: 2px solid #D90429;
+}

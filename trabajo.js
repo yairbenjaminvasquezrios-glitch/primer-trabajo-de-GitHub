@@ -1,1 +1,16 @@
-(()=>{let B=document.body,b=B.appendChild(Object.assign(document.createElement("button"),{textContent:"NO TOCAR",style:"padding:12px 24px;font-size:16px;cursor:pointer;background:#ff4757;color:#fff;border:0;border-radius:6px"}));b.onclick=()=>{B.style.transition="1.5s";B.style.transform="rotate(1080deg)";setTimeout(()=>B.style.transition=B.style.transform="",1500)}})()
+(() => {
+    const body = document.body;
+    const boton = document.createElement("button");
+  
+    boton.textContent = "NO TOCAR";
+    // Evento al hacer clic
+    boton.addEventListener("click", () => {
+      body.animate(
+        { rotate: "10000deg" },
+        { duration: 3000 }
+      );
+    });
+  
+    body.appendChild(boton);
+  })();
+  
