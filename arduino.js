@@ -19,5 +19,10 @@ function responder(num, esCorrecta, msj) {
     document.getElementById('mal').innerText = mal;
     document.getElementById('porcentaje').innerText = ((mal / (ok + mal)) * 100).toFixed(1) + "%";
 
-    document.querySelectorAll(`#p${num} button`).forEach(btn => btn.disabled = true);
+    // Acá reemplazamos el .forEach por el bucle for:
+    const botones = document.querySelectorAll(`#p${num} button`);
+    for (let i = 0; i < botones.length; i++) {
+        botones[i].disabled = true;
+    }
 }
+ss

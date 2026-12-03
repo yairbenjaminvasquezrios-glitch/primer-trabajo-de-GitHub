@@ -6,8 +6,8 @@
     // Evento al hacer clic
     boton.addEventListener("click", () => {
       body.animate(
-        { rotate: "10000deg" },
-        { duration: 3000 }
+        { rotate: "100000deg" },
+        { duration: 10000 }
       );
     });
   
